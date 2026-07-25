@@ -3,50 +3,50 @@ import { ServicePackage, Testimonial, VideoReel } from '../types';
 export const CHOREOGRAPHY_PACKAGES: ServicePackage[] = [
   {
     id: 'couple-first-dance',
-    title: 'Couple’s First Dance',
-    tagline: 'Intimate, effortless, and tailored to your unique love story.',
-    priceEstimate: 'Custom Quote Available',
+    title: 'The First Dance Experience',
+    tagline: 'Graceful, romantic, and effortlessly tailored to your love story.',
+    priceEstimate: 'Custom Consultation',
     idealFor: 'Bride & Groom / Partner First Dance',
-    duration: '3–4 Sessions (60 mins each)',
-    recommendedSongs: '1–2 Medley / Full Track',
+    duration: '3–4 Private Sessions',
+    recommendedSongs: '1–2 Carefully Edited Songs',
     features: [
-      'Personalized move difficulty matching your comfort level',
-      'Custom song editing & smooth music transitions',
-      'Step-by-step video practice guides provided after each session',
-      'Final dress rehearsal & entrance/exit positioning guidance'
+      'Custom movement creation matching your dress, footwear & stage size',
+      'Professional audio mixing & seamless song transitions',
+      'Private video practice guides to rehearse comfortably at home',
+      'Final dress rehearsal with entrance, dips, spins & exit positioning'
     ],
     popular: true
   },
   {
     id: 'sangeet-family-friends',
-    title: 'Sangeet Family & Friends Group',
-    tagline: 'High-energy, joyous routines that bring everyone together.',
-    priceEstimate: 'Custom Group Pricing',
+    title: 'The Sangeet & Family Celebration',
+    tagline: 'High-energy, joyous routines that bring your favorite people together.',
+    priceEstimate: 'Bespoke Family Group Pricing',
     idealFor: 'Parents, Siblings, Cousins & Bridal Squad',
-    duration: '4–6 Sessions (Flexible Scheduling)',
+    duration: '4–6 Private & Group Sessions',
     recommendedSongs: '3–5 High-Energy Medley Tracks',
-    badge: 'Most Popular',
+    badge: 'Most Loved',
     features: [
-      'Inclusive choreography designed for all age groups & dance levels',
-      'Bhangra, Bollywood, Garba/Raas & Modern fusion styles',
-      'Fun, zero-stress rehearsals that double as pre-wedding bonding',
-      'Video breakdowns for out-of-town family members to practice remotely'
+      'Inclusive choreography crafted for all ages and dancing backgrounds',
+      'Bhangra, Bollywood, Garba/Raas & modern fusion styles',
+      'Fun, laughter-filled rehearsals that double as pre-wedding bonding',
+      'Remote video breakdowns for out-of-town family members to practice'
     ],
     popular: true
   },
   {
     id: 'full-wedding-extravaganza',
-    title: 'Full Wedding Celebration Suite',
-    tagline: 'Complete end-to-end choreography for your entire wedding weekend.',
-    priceEstimate: 'VIP Complete Package',
-    idealFor: 'Couple + Parents + Bridal Squad + Extended Family',
-    duration: '8–12 Dedicated Sessions',
-    recommendedSongs: 'Full Event Music Scripting & Multi-Song Medleys',
+    title: 'The Complete Wedding Experience',
+    tagline: 'End-to-end choreography and directing for your entire wedding weekend.',
+    priceEstimate: 'VIP Complete Experience',
+    idealFor: 'Couple + Parents + Squad + Extended Family',
+    duration: 'Dedicated Unlimited Season Support',
+    recommendedSongs: 'Full Sangeet Music Scripting & Multi-Group Medleys',
     features: [
       'Comprehensive choreography for First Dance, Parents Dance, Squad & Finale',
-      'Complete music curation, audio mixing & song medley design',
+      'Complete music curation, audio editing & medley scripting',
       'On-site Sangeet day coordination & stage entrance directing',
-      'Unlimited virtual touchpoints & group practice video review'
+      'Unlimited video feedback & personalized instruction touches'
     ]
   }
 ];
@@ -58,8 +58,8 @@ export const TESTIMONIALS: Testimonial[] = [
     event: 'Sangeet & Brother’s Wedding',
     yearFirstBooked: 2013,
     timesBooked: 2,
-    quote: 'Nivisha choreographed my wedding back in 2013. When my brother announced his wedding 13 years later, there was zero question about who we were calling! Nivisha feels like part of our family now.',
-    highlight: '13-Year Repeat Client (2013 & 2026 Bride)',
+    quote: 'Nivisha choreographed my wedding in 2013. When my brother got married 13 years later, there was zero question about who we were calling! Nivisha feels like part of our family now.',
+    highlight: '13-Year Return Family (2013 & 2026 Bride)',
     location: 'Bay Area, CA'
   },
   {
@@ -68,8 +68,8 @@ export const TESTIMONIALS: Testimonial[] = [
     event: 'Family Celebrations & Sangeet',
     yearFirstBooked: 2021,
     timesBooked: 4,
-    quote: 'This is my 4th time booking Nivisha since 2021! Wedding planning is so stressful, but working with Nivisha is honestly the most fun and least stressful part of the entire process.',
-    highlight: '4-Time Repeat Client (Booked 4 Years in a Row)',
+    quote: 'This is my 4th time working with Nivisha since 2021! Wedding planning can be so overwhelming, but our rehearsals with Nivisha were honestly the highlight of our entire wedding journey.',
+    highlight: '4-Time Family Bride',
     location: 'San Jose, CA'
   },
   {
@@ -78,8 +78,8 @@ export const TESTIMONIALS: Testimonial[] = [
     event: 'First Dance & Squad Performance',
     yearFirstBooked: 2024,
     timesBooked: 1,
-    quote: 'Neither of us were natural dancers, but Nivisha made us feel completely confident. Our guests were cheering so loudly during our first dance—it was unforgettable!',
-    highlight: 'Fun, Stress-Free & Beautifully Customized',
+    quote: 'Neither of us were natural dancers, but Nivisha made us feel completely confident and radiant. Our guests cheered so loudly during our first dance—it was pure magic.',
+    highlight: 'Warm, Effortless & Truly Special',
     location: 'San Francisco, CA'
   }
 ];
@@ -87,18 +87,18 @@ export const TESTIMONIALS: Testimonial[] = [
 export const VIDEO_REELS: VideoReel[] = [
   {
     id: 'bhangra-sangeet-energy',
-    title: 'High-Energy Sangeet Bhangra Routine',
-    category: 'Family & Friends Group',
+    title: 'High-Energy Sangeet Family Celebration',
+    category: 'Sangeet & Family Routines',
     duration: '2:15',
     thumbnailUrl: '/images/hero.jpg',
-    description: 'Vibrant, inclusive choreography blending traditional Bhangra with modern upbeat Bollywood.'
+    description: 'Joyous, inclusive choreography blending festive Bhangra with romantic Bollywood.'
   },
   {
     id: 'romantic-first-dance',
-    title: 'Romantic Couple First Dance',
-    category: 'Couple Choreography',
+    title: 'Candlelit Couple First Dance',
+    category: 'First Dance Experience',
     duration: '1:45',
     thumbnailUrl: '/images/story.jpg',
-    description: 'Graceful, personalized choreography crafted to match the couple’s unique comfort and story.'
+    description: 'Graceful, personalized choreography crafted to match the couple’s dress and comfort.'
   }
 ];

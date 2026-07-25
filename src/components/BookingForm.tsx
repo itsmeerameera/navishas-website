@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Calendar, MessageCircle, Mail, Sparkles, Send, CheckCircle2 } from 'lucide-react';
+import { Calendar, MessageCircle, Mail, Sparkles, MapPin, Heart } from 'lucide-react';
 import { CHOREOGRAPHY_PACKAGES } from '../data/choreographyData';
 
 export const BookingForm: React.FC = () => {
@@ -9,8 +9,9 @@ export const BookingForm: React.FC = () => {
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
   const [eventDate, setEventDate] = useState('');
+  const [location, setLocation] = useState('');
   const [packageType, setPackageType] = useState(CHOREOGRAPHY_PACKAGES[0].title);
-  const [danceStyles, setDanceStyles] = useState<string[]>(['Bhangra', 'Bollywood']);
+  const [danceStyles, setDanceStyles] = useState<string[]>(['Bhangra', 'Bollywood Hits']);
   const [notes, setNotes] = useState('');
 
   const toggleStyle = (style: string) => {
@@ -21,15 +22,16 @@ export const BookingForm: React.FC = () => {
 
   const getEncodedMessage = () => {
     const text = `Hi Nivisha! 👋
-I would love to book a wedding choreography consultation!
+I would love to inquire about wedding choreography for our upcoming celebration!
 
-Name: ${name || 'N/A'}
+Couple / Contact Name: ${name || 'N/A'}
 Phone: ${phone || 'N/A'}
 Email: ${email || 'N/A'}
-Target Event Date: ${eventDate || 'TBD'}
-Package: ${packageType}
-Dance Styles: ${danceStyles.join(', ')}
-Notes: ${notes || 'None'}`;
+Wedding / Event Date: ${eventDate || 'TBD'}
+City / Venue Location: ${location || 'TBD'}
+Experience Interested In: ${packageType}
+Dance Preferences: ${danceStyles.join(', ')}
+Special Notes: ${notes || 'None'}`;
 
     return encodeURIComponent(text);
   };
@@ -43,38 +45,38 @@ Notes: ${notes || 'None'}`;
   const handleEmailSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const encoded = getEncodedMessage();
-    window.location.href = `mailto:nivisha.choreography@gmail.com?subject=Wedding%20Choreography%20Consultation%20Request&body=${encoded}`;
+    window.location.href = `mailto:nivisha.choreography@gmail.com?subject=Wedding%20Dance%20Choreography%20Inquiry&body=${encoded}`;
   };
 
   return (
-    <section id="book" className="py-16 md:py-24 relative overflow-hidden bg-purple-950/60 border-t border-amber-500/20">
+    <section id="book" className="py-16 md:py-24 relative overflow-hidden bg-[#FAF3EC] border-t border-[#C59B27]/25">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-xl mx-auto mb-10 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-semibold">
-            <Calendar className="w-4 h-4 text-amber-400" />
-            <span>Book Your Free Consultation</span>
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FCF2F4] border border-[#9F1239]/20 text-[#831843] text-xs font-semibold">
+            <Calendar className="w-4 h-4 text-[#C59B27]" />
+            <span>Check Wedding Date Availability</span>
           </div>
 
-          <h2 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-            Let’s Make Your Wedding Dance <span className="text-gradient-vibrant">Unforgettable</span>
+          <h2 className="font-serif text-3xl sm:text-5xl font-bold text-[#2C221E] tracking-tight">
+            Reserve Your <span className="text-burgundy-gradient">Wedding Date</span>
           </h2>
 
-          <p className="text-gray-300 text-sm sm:text-base">
-            Tell Nivisha about your upcoming event, preferred dance styles, and song ideas to receive your custom quote!
+          <p className="text-[#6B5C54] text-sm sm:text-base font-sans">
+            Tell Nivisha about your upcoming celebration, song ideas, and group details to receive your personalized choreography proposal.
           </p>
         </div>
 
         {/* Form Card */}
-        <div className="rounded-3xl glass-card p-6 sm:p-10 border border-amber-400/40 shadow-2xl space-y-6">
+        <div className="rounded-3xl bg-white p-6 sm:p-10 border border-[#C59B27]/30 shadow-2xl space-y-6">
           <form className="space-y-6">
             
             {/* Name & Phone */}
-            <div className="grid sm:grid-cols-2 gap-4">
+            <div className="grid sm:grid-cols-2 gap-5">
               <div>
-                <label className="block text-xs font-bold text-gray-300 mb-1.5 uppercase tracking-wide">
-                  Your Full Name *
+                <label className="block text-xs font-bold text-[#2C221E] mb-1.5 uppercase tracking-wider font-serif">
+                  Couple / Contact Name *
                 </label>
                 <input
                   type="text"
@@ -82,12 +84,12 @@ Notes: ${notes || 'None'}`;
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="e.g. Navisha Patel"
-                  className="w-full px-4 py-3 rounded-xl bg-purple-950/60 border border-white/15 text-white placeholder-gray-500 focus:outline-none focus:border-amber-400 text-sm"
+                  className="w-full px-4 py-3.5 rounded-2xl bg-[#FAF6F0] border border-[#C59B27]/25 text-[#2C221E] placeholder-gray-400 focus:outline-none focus:border-[#C59B27] text-sm font-sans"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-gray-300 mb-1.5 uppercase tracking-wide">
+                <label className="block text-xs font-bold text-[#2C221E] mb-1.5 uppercase tracking-wider font-serif">
                   Phone Number *
                 </label>
                 <input
@@ -96,15 +98,15 @@ Notes: ${notes || 'None'}`;
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="(555) 000-0000"
-                  className="w-full px-4 py-3 rounded-xl bg-purple-950/60 border border-white/15 text-white placeholder-gray-500 focus:outline-none focus:border-amber-400 text-sm"
+                  className="w-full px-4 py-3.5 rounded-2xl bg-[#FAF6F0] border border-[#C59B27]/25 text-[#2C221E] placeholder-gray-400 focus:outline-none focus:border-[#C59B27] text-sm font-sans"
                 />
               </div>
             </div>
 
-            {/* Email & Date */}
-            <div className="grid sm:grid-cols-2 gap-4">
+            {/* Email, Date & Location */}
+            <div className="grid sm:grid-cols-3 gap-5">
               <div>
-                <label className="block text-xs font-bold text-gray-300 mb-1.5 uppercase tracking-wide">
+                <label className="block text-xs font-bold text-[#2C221E] mb-1.5 uppercase tracking-wider font-serif">
                   Email Address
                 </label>
                 <input
@@ -112,36 +114,49 @@ Notes: ${notes || 'None'}`;
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="navisha@example.com"
-                  className="w-full px-4 py-3 rounded-xl bg-purple-950/60 border border-white/15 text-white placeholder-gray-500 focus:outline-none focus:border-amber-400 text-sm"
+                  className="w-full px-4 py-3.5 rounded-2xl bg-[#FAF6F0] border border-[#C59B27]/25 text-[#2C221E] placeholder-gray-400 focus:outline-none focus:border-[#C59B27] text-sm font-sans"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-gray-300 mb-1.5 uppercase tracking-wide">
-                  Approximate Wedding / Event Date
+                <label className="block text-xs font-bold text-[#2C221E] mb-1.5 uppercase tracking-wider font-serif">
+                  Wedding / Event Date
                 </label>
                 <input
                   type="date"
                   value={eventDate}
                   onChange={(e) => setEventDate(e.target.value)}
-                  className="w-full px-4 py-3 rounded-xl bg-purple-950/60 border border-white/15 text-white focus:outline-none focus:border-amber-400 text-sm"
+                  className="w-full px-4 py-3.5 rounded-2xl bg-[#FAF6F0] border border-[#C59B27]/25 text-[#2C221E] focus:outline-none focus:border-[#C59B27] text-sm font-sans"
+                />
+              </div>
+
+              <div>
+                <label className="block text-xs font-bold text-[#2C221E] mb-1.5 uppercase tracking-wider font-serif">
+                  City / Venue Location
+                </label>
+                <input
+                  type="text"
+                  value={location}
+                  onChange={(e) => setLocation(e.target.value)}
+                  placeholder="e.g. San Jose, CA"
+                  className="w-full px-4 py-3.5 rounded-2xl bg-[#FAF6F0] border border-[#C59B27]/25 text-[#2C221E] placeholder-gray-400 focus:outline-none focus:border-[#C59B27] text-sm font-sans"
                 />
               </div>
             </div>
 
             {/* Package Selector */}
             <div>
-              <label className="block text-xs font-bold text-gray-300 mb-1.5 uppercase tracking-wide">
-                Preferred Choreography Package
+              <label className="block text-xs font-bold text-[#2C221E] mb-1.5 uppercase tracking-wider font-serif">
+                Experience Interested In
               </label>
               <select
                 id="packageSelect"
                 value={packageType}
                 onChange={(e) => setPackageType(e.target.value)}
-                className="w-full px-4 py-3 rounded-xl bg-purple-950/60 border border-white/15 text-white focus:outline-none focus:border-amber-400 text-sm"
+                className="w-full px-4 py-3.5 rounded-2xl bg-[#FAF6F0] border border-[#C59B27]/25 text-[#2C221E] focus:outline-none focus:border-[#C59B27] text-sm font-sans"
               >
                 {CHOREOGRAPHY_PACKAGES.map((pkg) => (
-                  <option key={pkg.id} value={pkg.title} className="bg-purple-950 text-white">
+                  <option key={pkg.id} value={pkg.title} className="bg-white text-[#2C221E]">
                     {pkg.title} ({pkg.idealFor})
                   </option>
                 ))}
@@ -150,8 +165,8 @@ Notes: ${notes || 'None'}`;
 
             {/* Preferred Dance Styles */}
             <div>
-              <label className="block text-xs font-bold text-gray-300 mb-2 uppercase tracking-wide">
-                Dance Styles & Medley Preferences
+              <label className="block text-xs font-bold text-[#2C221E] mb-2 uppercase tracking-wider font-serif">
+                Dance Styles & Music Preferences
               </label>
               <div className="flex flex-wrap gap-2">
                 {['Bhangra', 'Bollywood Hits', 'Garba / Raas', 'Romantic Couple Medley', 'Semi-Classical Fusion', 'Hip-Hop Fusion'].map((style) => {
@@ -161,10 +176,10 @@ Notes: ${notes || 'None'}`;
                       key={style}
                       type="button"
                       onClick={() => toggleStyle(style)}
-                      className={`px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-all ${
+                      className={`px-4 py-2 rounded-full text-xs font-semibold border transition-all ${
                         selected
-                          ? 'bg-gradient-gold-btn text-white border-amber-400 shadow-md'
-                          : 'bg-white/5 border-white/15 text-gray-300 hover:text-white'
+                          ? 'btn-wedding-gold text-white border-transparent shadow-xs'
+                          : 'bg-[#FAF6F0] border-[#C59B27]/25 text-[#6B5C54] hover:text-[#2C221E]'
                       }`}
                     >
                       {selected && '✓ '}
@@ -177,15 +192,15 @@ Notes: ${notes || 'None'}`;
 
             {/* Notes */}
             <div>
-              <label className="block text-xs font-bold text-gray-300 mb-1.5 uppercase tracking-wide">
-                Special Requests or Questions for Nivisha
+              <label className="block text-xs font-bold text-[#2C221E] mb-1.5 uppercase tracking-wider font-serif">
+                Tell Nivisha About Your Wedding Vision
               </label>
               <textarea
                 rows={3}
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
-                placeholder="Tell Nivisha about your group size, song ideas, or any questions..."
-                className="w-full px-4 py-3 rounded-xl bg-purple-950/60 border border-white/15 text-white placeholder-gray-500 focus:outline-none focus:border-amber-400 text-sm resize-none"
+                placeholder="Share your song choices, group size, or any special requests..."
+                className="w-full px-4 py-3.5 rounded-2xl bg-[#FAF6F0] border border-[#C59B27]/25 text-[#2C221E] placeholder-gray-400 focus:outline-none focus:border-[#C59B27] text-sm font-sans resize-none"
               />
             </div>
 
@@ -194,24 +209,24 @@ Notes: ${notes || 'None'}`;
               <button
                 type="button"
                 onClick={handleWhatsAppSubmit}
-                className="w-full py-4 rounded-xl bg-gradient-gold-btn text-white font-bold text-sm shadow-xl flex items-center justify-center gap-2 hover:scale-[1.02] transition-transform"
+                className="w-full py-4 rounded-full btn-wedding-gold text-white font-bold text-sm shadow-xl flex items-center justify-center gap-2.5 hover:scale-[1.01]"
               >
                 <MessageCircle className="w-5 h-5 fill-white" />
-                <span>Send Request via WhatsApp</span>
+                <span>Inquire Date via WhatsApp</span>
               </button>
 
               <button
                 type="button"
                 onClick={handleEmailSubmit}
-                className="w-full py-4 rounded-xl glass-panel text-gray-200 hover:text-white font-bold text-sm border border-amber-500/40 flex items-center justify-center gap-2 hover:border-amber-400 transition-colors"
+                className="w-full py-4 rounded-full btn-wedding-outline font-bold text-sm flex items-center justify-center gap-2.5"
               >
-                <Mail className="w-5 h-5 text-amber-400" />
-                <span>Send Request via Email</span>
+                <Mail className="w-5 h-5 text-[#831843]" />
+                <span>Send Wedding Email Inquiry</span>
               </button>
             </div>
 
-            <p className="text-[11px] text-center text-gray-400 pt-2">
-              🔒 Direct mobile submission pre-fills your request instantly without spam or delays.
+            <p className="text-[11px] text-center text-[#6B5C54] pt-2 font-sans">
+              ✨ Direct inquiry pre-fills your request instantly on mobile with no hidden fees or automated sales calls.
             </p>
 
           </form>

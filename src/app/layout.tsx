@@ -1,24 +1,26 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const cormorant = Cormorant_Garamond({
+  variable: "--font-serif",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const jakarta = Plus_Jakarta_Sans({
+  variable: "--font-sans",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
-  title: "Nivisha Wedding Dance Choreography | Fun & Stress-Free Sangeet & Couple Dances",
-  description: "Customized wedding dance choreography for couples, families, and friends. Bhangra, Garba, Bollywood medleys, and couple first dances. Book your consultation with Nivisha today!",
-  keywords: ["wedding dance choreography", "sangeet choreography", "first dance lessons", "bhangra choreography", "garba dance teacher", "nivisha choreography"],
+  title: "Nivisha Wedding Dance Choreography | Bespoke Wedding & Sangeet Dance Experience",
+  description: "Bespoke wedding dance choreography for couples, families, and friends. Creating effortless, joyful first dances and Sangeet celebrations.",
+  keywords: ["wedding dance choreography", "sangeet choreography", "first dance lessons", "bhangra choreography", "nivisha choreography"],
   openGraph: {
     title: "Nivisha Wedding Dance Choreography",
-    description: "Turn your wedding dance into the most fun part of wedding planning!",
+    description: "Dancing into your forever with confidence, joy, and family love.",
     images: ["/images/hero.jpg"],
   },
 };
@@ -31,9 +33,11 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased dark`}
+      className={`${cormorant.variable} ${jakarta.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#0f0b17] text-white">{children}</body>
+      <body className="min-h-full flex flex-col font-sans bg-[#FAF6F0] text-[#2C221E] selection:bg-[#D97706] selection:text-white">
+        {children}
+      </body>
     </html>
   );
 }

@@ -2,6 +2,7 @@ import React from 'react';
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { StorySection } from '@/components/StorySection';
+import { ProcessSection } from '@/components/ProcessSection';
 import { ServicesSection } from '@/components/ServicesSection';
 import { TestimonialsSection } from '@/components/TestimonialsSection';
 import { VideoGallery } from '@/components/VideoGallery';
@@ -10,11 +11,12 @@ import { Footer } from '@/components/Footer';
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#0f0b17] text-gray-100 flex flex-col font-sans selection:bg-amber-500 selection:text-white">
+    <div className="min-h-screen bg-[#FAF6F0] text-[#2C221E] flex flex-col font-sans selection:bg-[#C59B27] selection:text-white">
       <Header />
       <main className="flex-1">
         <Hero />
         <StorySection />
+        <ProcessSection />
         <ServicesSection />
         <TestimonialsSection />
         <VideoGallery />
