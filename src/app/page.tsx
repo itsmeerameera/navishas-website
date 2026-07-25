@@ -6,6 +6,7 @@ import { ProcessSection } from '@/components/ProcessSection';
 import { ServicesSection } from '@/components/ServicesSection';
 import { TestimonialsSection } from '@/components/TestimonialsSection';
 import { VideoGallery } from '@/components/VideoGallery';
+import { FAQSection } from '@/components/FAQSection';
 import { BookingForm } from '@/components/BookingForm';
 import { Footer } from '@/components/Footer';
 
@@ -20,6 +21,7 @@ export default function Home() {
         <ServicesSection />
         <TestimonialsSection />
         <VideoGallery />
+        <FAQSection />
         <BookingForm />
       </main>
       <Footer />

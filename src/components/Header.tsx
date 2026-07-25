@@ -62,6 +62,9 @@ export const Header: React.FC = () => {
           <button onClick={() => scrollToSection('gallery')} className="hover:text-[#C59B27] transition-colors">
             Real Weddings
           </button>
+          <button onClick={() => scrollToSection('faq')} className="hover:text-[#C59B27] transition-colors">
+            FAQ
+          </button>
         </nav>
 
         {/* Mobile & Desktop Quick Action Button */}
