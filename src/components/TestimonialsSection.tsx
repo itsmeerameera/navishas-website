@@ -33,7 +33,7 @@ export const TestimonialsSection: React.FC = () => {
           </h2>
 
           <p className="text-[#6B5C54] text-sm sm:text-base font-sans">
-            "I have repeat clients returning 13 years later because I treat every family like my own." — Nivisha
+            "I have repeat clients returning 13 years later because I treat every family like my own." — Navisha
           </p>
         </div>
 

@@ -15,11 +15,11 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Nivisha Wedding Dance Choreography | Bespoke Wedding & Sangeet Dance Experience",
+  title: "Navisha Wedding Dance Choreography | Bespoke Wedding & Sangeet Dance Experience",
   description: "Bespoke wedding dance choreography for couples, families, and friends. Creating effortless, joyful first dances and Sangeet celebrations.",
-  keywords: ["wedding dance choreography", "sangeet choreography", "first dance lessons", "bhangra choreography", "nivisha choreography"],
+  keywords: ["wedding dance choreography", "sangeet choreography", "first dance lessons", "bhangra choreography", "navisha choreography"],
   openGraph: {
-    title: "Nivisha Wedding Dance Choreography",
+    title: "Navisha Wedding Dance Choreography",
     description: "Dancing into your forever with confidence, joy, and family love.",
     images: ["/images/hero.jpg"],
   },

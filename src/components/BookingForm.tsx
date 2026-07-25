@@ -21,7 +21,7 @@ export const BookingForm: React.FC = () => {
   };
 
   const getEncodedMessage = () => {
-    const text = `Hi Nivisha! 👋
+    const text = `Hi Navisha! 👋
 I would love to inquire about wedding choreography for our upcoming celebration!
 
 Couple / Contact Name: ${name || 'N/A'}
@@ -45,7 +45,7 @@ Special Notes: ${notes || 'None'}`;
   const handleEmailSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const encoded = getEncodedMessage();
-    window.location.href = `mailto:nivisha.choreography@gmail.com?subject=Wedding%20Dance%20Choreography%20Inquiry&body=${encoded}`;
+    window.location.href = `mailto:navisha.choreography@gmail.com?subject=Wedding%20Dance%20Choreography%20Inquiry&body=${encoded}`;
   };
 
   return (
@@ -64,7 +64,7 @@ Special Notes: ${notes || 'None'}`;
           </h2>
 
           <p className="text-[#6B5C54] text-sm sm:text-base font-sans">
-            Tell Nivisha about your upcoming celebration, song ideas, and group details to receive your personalized choreography proposal.
+            Tell Navisha about your upcoming celebration, song ideas, and group details to receive your personalized choreography proposal.
           </p>
         </div>
 
@@ -193,7 +193,7 @@ Special Notes: ${notes || 'None'}`;
             {/* Notes */}
             <div>
               <label className="block text-xs font-bold text-[#2C221E] mb-1.5 uppercase tracking-wider font-serif">
-                Tell Nivisha About Your Wedding Vision
+                Tell Navisha About Your Wedding Vision
               </label>
               <textarea
                 rows={3}

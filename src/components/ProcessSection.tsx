@@ -13,7 +13,7 @@ export const ProcessSection: React.FC = () => {
     {
       step: '02',
       title: 'Custom Audio Medley & Choreography',
-      description: 'Nivisha professionally edits your music medleys and designs moves that make you look natural and effortless.'
+      description: 'Navisha professionally edits your music medleys and designs moves that make you look natural and effortless.'
     },
     {
       step: '03',

@@ -16,7 +16,7 @@ export const StorySection: React.FC = () => {
               <div className="relative h-[380px] sm:h-[460px] rounded-2xl overflow-hidden">
                 <Image
                   src="/images/story.jpg"
-                  alt="Nivisha teaching choreography to family group"
+                  alt="Navisha teaching choreography to family group"
                   fill
                   className="object-cover"
                 />
@@ -37,7 +37,7 @@ export const StorySection: React.FC = () => {
           <div className="lg:col-span-7 space-y-6 order-1 lg:order-2">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FCF2F4] border border-[#9F1239]/20 text-[#831843] text-xs font-semibold">
               <Sparkles className="w-4 h-4 text-[#C59B27]" />
-              <span>Meet Nivisha</span>
+              <span>Meet Navisha</span>
             </div>
 
             <h2 className="font-serif text-3xl sm:text-5xl font-bold text-[#2C221E] tracking-tight leading-snug">
@@ -76,7 +76,7 @@ export const StorySection: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="font-serif font-bold text-base text-[#2C221E]">Zero Stress Guarantee</h4>
-                  <p className="text-xs text-[#6B5C54] mt-0.5">Wedding planning is hard; dance practice with Nivisha is pure fun.</p>
+                  <p className="text-xs text-[#6B5C54] mt-0.5">Wedding planning is hard; dance practice with Navisha is pure fun.</p>
                 </div>
               </div>
             </div>

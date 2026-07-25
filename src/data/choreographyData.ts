@@ -58,7 +58,7 @@ export const TESTIMONIALS: Testimonial[] = [
     event: 'Sangeet & Brother’s Wedding',
     yearFirstBooked: 2013,
     timesBooked: 2,
-    quote: 'Nivisha choreographed my wedding in 2013. When my brother got married 13 years later, there was zero question about who we were calling! Nivisha feels like part of our family now.',
+    quote: 'Navisha choreographed my wedding in 2013. When my brother got married 13 years later, there was zero question about who we were calling! Navisha feels like part of our family now.',
     highlight: '13-Year Return Family (2013 & 2026 Bride)',
     location: 'Bay Area, CA'
   },
@@ -68,7 +68,7 @@ export const TESTIMONIALS: Testimonial[] = [
     event: 'Family Celebrations & Sangeet',
     yearFirstBooked: 2021,
     timesBooked: 4,
-    quote: 'This is my 4th time working with Nivisha since 2021! Wedding planning can be so overwhelming, but our rehearsals with Nivisha were honestly the highlight of our entire wedding journey.',
+    quote: 'This is my 4th time working with Navisha since 2021! Wedding planning can be so overwhelming, but our rehearsals with Navisha were honestly the highlight of our entire wedding journey.',
     highlight: '4-Time Family Bride',
     location: 'San Jose, CA'
   },
@@ -78,7 +78,7 @@ export const TESTIMONIALS: Testimonial[] = [
     event: 'First Dance & Squad Performance',
     yearFirstBooked: 2024,
     timesBooked: 1,
-    quote: 'Neither of us were natural dancers, but Nivisha made us feel completely confident and radiant. Our guests cheered so loudly during our first dance—it was pure magic.',
+    quote: 'Neither of us were natural dancers, but Navisha made us feel completely confident and radiant. Our guests cheered so loudly during our first dance—it was pure magic.',
     highlight: 'Warm, Effortless & Truly Special',
     location: 'San Francisco, CA'
   }

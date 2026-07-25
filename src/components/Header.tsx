@@ -28,7 +28,7 @@ export const Header: React.FC = () => {
           </div>
           <div>
             <div className="font-serif font-bold text-xl sm:text-2xl tracking-wide text-[#2C221E] flex items-center gap-1.5">
-              Nivisha
+              Navisha
               <Heart className="w-3.5 h-3.5 text-[#9F1239] fill-[#9F1239]" />
             </div>
             <p className="text-[10px] sm:text-xs text-[#831843] font-medium tracking-widest uppercase">
@@ -40,7 +40,7 @@ export const Header: React.FC = () => {
         {/* Desktop Navigation Links */}
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-[#443933]">
           <button onClick={() => scrollToSection('story')} className="hover:text-[#C59B27] transition-colors">
-            Meet Nivisha
+            Meet Navisha
           </button>
           <button onClick={() => scrollToSection('services')} className="hover:text-[#C59B27] transition-colors">
             Dance Experiences
@@ -59,7 +59,7 @@ export const Header: React.FC = () => {
         {/* Mobile & Desktop Quick Action Button */}
         <div className="flex items-center gap-3">
           <a
-            href="https://wa.me/?text=Hi%20Nivisha!%20I'd%20love%20to%20inquire%20about%20wedding%20dance%20choreography%20for%20my%20upcoming%20wedding!"
+            href="https://wa.me/?text=Hi%20Navisha!%20I'd%20love%20to%20inquire%20about%20wedding%20dance%20choreography%20for%20my%20upcoming%20wedding!"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 px-4 py-2.5 rounded-full btn-wedding-gold text-xs sm:text-sm font-semibold shadow-md"
@@ -87,7 +87,7 @@ export const Header: React.FC = () => {
             onClick={() => scrollToSection('story')} 
             className="text-left font-serif font-semibold text-lg text-[#2C221E] hover:text-[#C59B27] py-2 border-b border-[#C59B27]/10"
           >
-            Meet Nivisha
+            Meet Navisha
           </button>
           <button 
             onClick={() => scrollToSection('services')} 

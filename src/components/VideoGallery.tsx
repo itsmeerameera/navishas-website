@@ -95,11 +95,11 @@ export const VideoGallery: React.FC = () => {
               <div>
                 <p className="font-serif text-base font-bold text-[#2C221E]">Full Wedding Routine Video Preview</p>
                 <p className="text-xs text-[#6B5C54] max-w-sm mt-1 font-sans">
-                  Connect directly with Nivisha on WhatsApp to watch private client dance routine samples and song medleys!
+                  Connect directly with Navisha on WhatsApp to watch private client dance routine samples and song medleys!
                 </p>
               </div>
               <a
-                href="https://wa.me/?text=Hi%20Nivisha!%20I'd%20love%20to%20watch%20sample%20dance%20routine%20reels%20for%20my%20wedding!"
+                href="https://wa.me/?text=Hi%20Navisha!%20I'd%20love%20to%20watch%20sample%20dance%20routine%20reels%20for%20my%20wedding!"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3 rounded-full btn-wedding-gold font-bold text-xs shadow-lg"

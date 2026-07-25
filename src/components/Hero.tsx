@@ -55,7 +55,7 @@ export const Hero: React.FC = () => {
                 className="w-full sm:w-auto px-8 py-4 rounded-full btn-wedding-outline font-serif font-bold text-base flex items-center justify-center gap-2"
               >
                 <Heart className="w-4 h-4 text-[#9F1239] fill-[#9F1239]" />
-                Meet Nivisha
+                Meet Navisha
               </button>
             </div>
 
@@ -83,7 +83,7 @@ export const Hero: React.FC = () => {
               <div className="relative h-[360px] sm:h-[440px] rounded-2xl overflow-hidden">
                 <Image
                   src="/images/hero.jpg"
-                  alt="Romantic First Dance Choreography Session with Nivisha"
+                  alt="Romantic First Dance Choreography Session with Navisha"
                   fill
                   priority
                   className="object-cover hover:scale-105 transition-transform duration-700"
