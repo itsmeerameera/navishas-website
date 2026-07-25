@@ -2,6 +2,7 @@ import React from 'react';
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { StorySection } from '@/components/StorySection';
+import { WhatsDifferentSection } from '@/components/WhatsDifferentSection';
 import { ProcessSection } from '@/components/ProcessSection';
 import { ServicesSection } from '@/components/ServicesSection';
 import { TestimonialsSection } from '@/components/TestimonialsSection';
@@ -17,6 +18,7 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <StorySection />
+        <WhatsDifferentSection />
         <ProcessSection />
         <ServicesSection />
         <TestimonialsSection />
