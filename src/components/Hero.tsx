@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { Heart, Calendar, Sparkles, Star, Award } from 'lucide-react';
+import { Heart, Calendar, Sparkles } from 'lucide-react';
 
 export const Hero: React.FC = () => {
   const scrollToBooking = () => {
@@ -11,7 +11,7 @@ export const Hero: React.FC = () => {
   };
 
   return (
-    <section className="relative pt-10 pb-16 md:pt-16 md:pb-24 overflow-hidden bg-gradient-to-b from-[#FAF6F0] via-[#FDF8F3] to-[#FAF6F0]">
+    <section className="relative pt-8 pb-16 md:pt-14 md:pb-24 overflow-hidden bg-gradient-to-b from-[#FAF6F0] via-[#FDF8F3] to-[#FAF6F0]">
       {/* Background Soft Gold Glow */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-[#C59B27]/10 blur-3xl rounded-full pointer-events-none" />
 
@@ -21,20 +21,29 @@ export const Hero: React.FC = () => {
           {/* Hero Content Left */}
           <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
             
-            {/* Top Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FCF2F4] border border-[#9F1239]/20 text-[#831843] text-xs sm:text-sm font-semibold shadow-xs">
-              <Sparkles className="w-4 h-4 text-[#C59B27]" />
-              <span>Bespoke Wedding & Sangeet Choreography</span>
+            {/* Brand Art Badge Banner */}
+            <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-white border border-[#C59B27]/30 shadow-md">
+              <div className="relative w-7 h-7 rounded-full overflow-hidden bg-white">
+                <Image
+                  src="/images/satrang_logo.png"
+                  alt="Satrang Dance Logo"
+                  fill
+                  className="object-contain"
+                />
+              </div>
+              <span className="font-serif font-bold text-sm text-[#2C221E]">
+                Satrang Dance <span className="font-sans font-normal text-xs text-[#831843]">by Navisha</span>
+              </span>
             </div>
 
             {/* Headline */}
             <h1 className="font-serif text-4xl sm:text-6xl lg:text-6xl font-bold text-[#2C221E] tracking-tight leading-[1.15]">
-              Dance Into Your Forever with <span className="text-burgundy-gradient">Confidence & Joy</span>
+              Dance Into Your Forever in <span className="text-burgundy-gradient">Seven Colors of Joy</span>
             </h1>
 
             {/* Subtitle */}
             <p className="text-[#6B5C54] text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed font-sans">
-              Personalized choreography tailored to your love story, family traditions, and favorite songs. We turn dance rehearsals into the most fun, stress-free highlight of your wedding journey.
+              Bespoke wedding dance choreography by Navisha. From vibrant Bhangra & festive Garba to romantic first dances—we bring your favorite songs to life with pure laughter, confidence, and family love.
             </p>
 
             {/* Action Buttons */}
@@ -77,31 +86,42 @@ export const Hero: React.FC = () => {
 
           </div>
 
-          {/* Hero Visual Right */}
-          <div className="lg:col-span-5 relative">
-            <div className="relative rounded-3xl overflow-hidden wedding-card p-3 border border-[#C59B27]/30 shadow-2xl">
-              <div className="relative h-[360px] sm:h-[440px] rounded-2xl overflow-hidden">
+          {/* Hero Visual Right with Featured Satrang Artwork Showcase */}
+          <div className="lg:col-span-5 space-y-4">
+            
+            {/* Satrang Artwork Card */}
+            <div className="rounded-3xl bg-white p-4 border border-[#C59B27]/30 shadow-xl text-center space-y-3 relative overflow-hidden">
+              <div className="relative w-full h-48 sm:h-56 rounded-2xl overflow-hidden bg-white border border-gray-100">
                 <Image
-                  src="/images/hero.jpg"
-                  alt="Romantic First Dance Choreography Session with Navisha"
+                  src="/images/satrang_logo.png"
+                  alt="Satrang Dance Official Brand Artwork"
                   fill
                   priority
+                  className="object-contain p-2"
+                />
+              </div>
+              <div className="px-2">
+                <span className="font-serif font-bold text-lg text-[#2C221E] block">Satrang Dance</span>
+                <p className="text-xs text-[#6B5C54]">"Satrang" = The Seven Colors of Celebration, Unity & Love</p>
+              </div>
+            </div>
+
+            {/* Wedding Dance Photo Card */}
+            <div className="relative rounded-3xl overflow-hidden wedding-card p-2.5 border border-[#C59B27]/30 shadow-xl">
+              <div className="relative h-[200px] sm:h-[240px] rounded-2xl overflow-hidden">
+                <Image
+                  src="/images/hero.jpg"
+                  alt="First Dance Session with Navisha"
+                  fill
                   className="object-cover hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#2C221E]/80 via-transparent to-transparent" />
-                
-                {/* Romantic Overlay Card */}
-                <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-white/95 backdrop-blur-md border border-[#C59B27]/30 shadow-lg flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-[#FCF2F4] flex items-center justify-center text-[#831843] shrink-0">
-                    <Heart className="w-5 h-5 fill-[#831843]" />
-                  </div>
-                  <div>
-                    <div className="font-serif font-bold text-sm text-[#2C221E]">Family & Friends Bonding</div>
-                    <div className="text-xs text-[#6B5C54]">"The most memorable part of our entire wedding."</div>
-                  </div>
+                <div className="absolute bottom-3 left-4 right-4 text-white text-xs font-serif font-bold">
+                  Bespoke Rehearsals for Couples & Families
                 </div>
               </div>
             </div>
+
           </div>
 
         </div>

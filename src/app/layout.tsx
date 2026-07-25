@@ -15,13 +15,13 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Navisha Wedding Dance Choreography | Bespoke Wedding & Sangeet Dance Experience",
-  description: "Bespoke wedding dance choreography for couples, families, and friends. Creating effortless, joyful first dances and Sangeet celebrations.",
-  keywords: ["wedding dance choreography", "sangeet choreography", "first dance lessons", "bhangra choreography", "navisha choreography"],
+  title: "Satrang Dance by Navisha | Wedding & Sangeet Dance Choreography",
+  description: "Satrang Dance by Navisha - Bespoke wedding dance choreography for couples, families, and friends. Creating effortless, joyful first dances and Sangeet celebrations.",
+  keywords: ["Satrang Dance", "Navisha Choreography", "wedding dance choreography", "sangeet choreography", "bhangra choreography", "garba dance teacher"],
   openGraph: {
-    title: "Navisha Wedding Dance Choreography",
-    description: "Dancing into your forever with confidence, joy, and family love.",
-    images: ["/images/hero.jpg"],
+    title: "Satrang Dance by Navisha | Wedding Dance Choreography",
+    description: "Dancing into your forever with seven colors of joy, confidence, and family love.",
+    images: ["/images/satrang_logo.png"],
   },
 };
 
@@ -35,7 +35,7 @@ export default function RootLayout({
       lang="en"
       className={`${cormorant.variable} ${jakarta.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-sans bg-[#FAF6F0] text-[#2C221E] selection:bg-[#D97706] selection:text-white">
+      <body className="min-h-full flex flex-col font-sans bg-[#FAF6F0] text-[#2C221E] selection:bg-[#C59B27] selection:text-white">
         {children}
       </body>
     </html>

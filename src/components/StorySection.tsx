@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { Heart, Sparkles, UserCheck, ShieldCheck } from 'lucide-react';
+import { Heart, Sparkles, UserCheck, ShieldCheck, Palette } from 'lucide-react';
 
 export const StorySection: React.FC = () => {
   return (
@@ -11,9 +11,9 @@ export const StorySection: React.FC = () => {
         <div className="grid lg:grid-cols-12 gap-12 items-center">
           
           {/* Story Image Left */}
-          <div className="lg:col-span-5 relative order-2 lg:order-1">
+          <div className="lg:col-span-5 relative order-2 lg:order-1 space-y-4">
             <div className="relative rounded-3xl overflow-hidden wedding-card p-3 border border-[#C59B27]/30 shadow-2xl">
-              <div className="relative h-[380px] sm:h-[460px] rounded-2xl overflow-hidden">
+              <div className="relative h-[340px] sm:h-[400px] rounded-2xl overflow-hidden">
                 <Image
                   src="/images/story.jpg"
                   alt="Navisha teaching choreography to family group"
@@ -27,7 +27,7 @@ export const StorySection: React.FC = () => {
               <div className="absolute -bottom-6 left-6 right-6 p-4 rounded-2xl bg-white border border-[#C59B27]/40 shadow-xl flex items-start gap-3">
                 <Heart className="w-6 h-6 text-[#9F1239] fill-[#9F1239] shrink-0 mt-0.5" />
                 <p className="font-serif text-sm italic text-[#2C221E]">
-                  "I don't just teach dance steps—I develop long-lasting relationships and treat every client like family."
+                  "At Satrang Dance, I don't just teach steps—I develop long-lasting relationships and treat every client like family."
                 </p>
               </div>
             </div>
@@ -37,24 +37,24 @@ export const StorySection: React.FC = () => {
           <div className="lg:col-span-7 space-y-6 order-1 lg:order-2">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FCF2F4] border border-[#9F1239]/20 text-[#831843] text-xs font-semibold">
               <Sparkles className="w-4 h-4 text-[#C59B27]" />
-              <span>Meet Navisha</span>
+              <span>The Story Behind Satrang Dance</span>
             </div>
 
             <h2 className="font-serif text-3xl sm:text-5xl font-bold text-[#2C221E] tracking-tight leading-snug">
-              Why I Love Teaching <span className="text-burgundy-gradient">Couples & Families</span>
+              Bringing <span className="text-burgundy-gradient">Seven Colors of Dance</span> to Your Celebration
             </h2>
 
             <div className="space-y-4 text-[#6B5C54] text-base leading-relaxed font-sans">
               <p>
-                "I started out as a stage dancer performing Bhangra, Raas, and Garba on competitive teams. But over time, performing on stage began to feel impersonal—you'd perform a set routine at someone's wedding and leave without ever making a true connection."
+                <strong>Why "Satrang"?</strong> In Indian tradition, <em>Satrang</em> represents the seven vibrant colors of the rainbow. Navisha founded Satrang Dance to blend the rich spectrum of South Asian dance styles—Bhangra, Garba, Raas, Bollywood, Giddha, and romantic couple routines—into one joyful, cohesive experience.
               </p>
               
               <p>
-                "Everything changed when I started choreographing directly for couples and their families. Watching parents, siblings, and best friends come together to perform for their loved ones felt so much more intimate, meaningful, and joyful."
+                "I started out as a stage dancer performing Bhangra and Garba on competitive teams. But over time, performing on stage began to feel impersonal—you'd perform a set routine at someone's wedding and leave without ever making a true connection."
               </p>
 
               <p>
-                "I realized you could get a completely customized, high-energy performance created specifically for your family—for less than what you would pay to hire outside performers. So I pivoted entirely into wedding choreography, and I've been loving every moment since."
+                "Everything changed when I started choreographing directly for couples and their families through <strong>Satrang Dance</strong>. Watching parents, siblings, and best friends come together to perform for their loved ones felt so much more intimate, meaningful, and joyful."
               </p>
             </div>
 
@@ -62,11 +62,11 @@ export const StorySection: React.FC = () => {
             <div className="grid sm:grid-cols-2 gap-4 pt-4">
               <div className="p-4 rounded-2xl bg-white border border-[#C59B27]/25 shadow-xs flex items-start gap-3">
                 <div className="w-10 h-10 rounded-full bg-[#FCF2F4] flex items-center justify-center text-[#831843] shrink-0">
-                  <UserCheck className="w-5 h-5" />
+                  <Palette className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="font-serif font-bold text-base text-[#2C221E]">Part of the Family</h4>
-                  <p className="text-xs text-[#6B5C54] mt-0.5">Warm, encouraging environment where every dancer feels comfortable.</p>
+                  <h4 className="font-serif font-bold text-base text-[#2C221E]">7 Dance Styles</h4>
+                  <p className="text-xs text-[#6B5C54] mt-0.5">Bhangra, Garba/Raas, Bollywood, Giddha, First Dance & Fusion.</p>
                 </div>
               </div>
 

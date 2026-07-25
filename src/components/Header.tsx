@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import { MessageCircle, Menu, X, Heart } from 'lucide-react';
 
 export const Header: React.FC = () => {
@@ -16,23 +17,30 @@ export const Header: React.FC = () => {
 
   return (
     <header className="sticky top-0 z-50 wedding-glass-header border-b border-[#C59B27]/25 shadow-xs">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between">
         
-        {/* Brand Logo */}
+        {/* Brand Logo & Image */}
         <button 
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           className="flex items-center gap-3 text-left group"
         >
-          <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-[#C59B27] via-[#D97706] to-[#831843] flex items-center justify-center text-white font-serif font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
-            N
+          <div className="relative w-12 h-12 rounded-full overflow-hidden border-2 border-[#C59B27]/40 shadow-md bg-white p-0.5 group-hover:scale-105 transition-transform">
+            <Image
+              src="/images/satrang_logo.png"
+              alt="Satrang Dance Logo"
+              fill
+              className="object-contain"
+            />
           </div>
           <div>
             <div className="font-serif font-bold text-xl sm:text-2xl tracking-wide text-[#2C221E] flex items-center gap-1.5">
-              Navisha
-              <Heart className="w-3.5 h-3.5 text-[#9F1239] fill-[#9F1239]" />
+              Satrang Dance
+              <span className="text-xs font-sans font-normal text-[#831843] bg-[#FCF2F4] px-2 py-0.5 rounded-full border border-[#9F1239]/20 hidden sm:inline">
+                by Navisha
+              </span>
             </div>
             <p className="text-[10px] sm:text-xs text-[#831843] font-medium tracking-widest uppercase">
-              Wedding Dance Choreography
+              Wedding & Sangeet Choreography
             </p>
           </div>
         </button>
@@ -59,7 +67,7 @@ export const Header: React.FC = () => {
         {/* Mobile & Desktop Quick Action Button */}
         <div className="flex items-center gap-3">
           <a
-            href="https://wa.me/?text=Hi%20Navisha!%20I'd%20love%20to%20inquire%20about%20wedding%20dance%20choreography%20for%20my%20upcoming%20wedding!"
+            href="https://wa.me/?text=Hi%20Navisha!%20I'd%20love%20to%20inquire%20about%20Satrang%20Dance%20choreography%20for%20my%20upcoming%20wedding!"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 px-4 py-2.5 rounded-full btn-wedding-gold text-xs sm:text-sm font-semibold shadow-md"
@@ -87,7 +95,7 @@ export const Header: React.FC = () => {
             onClick={() => scrollToSection('story')} 
             className="text-left font-serif font-semibold text-lg text-[#2C221E] hover:text-[#C59B27] py-2 border-b border-[#C59B27]/10"
           >
-            Meet Navisha
+            Meet Navisha & Satrang Dance
           </button>
           <button 
             onClick={() => scrollToSection('services')} 
